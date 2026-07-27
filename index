@@ -29,7 +29,7 @@
 
     <script>
         const CONFIG = {
-            LIFF_ID: "2010088960-cJY7OeEm",
+            LIFF_ID: "2010866285-c2plCZCw",
             N8N_URL: "https://n8n.parzival0626.com/webhook/88164885-9c6f-4956-9b61-593146ec099f",
             MOBILE_OA_ID: "@200ioilm",
             PC_OA_ID: "@200ioilm",
